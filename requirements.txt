@@ -1,0 +1,12 @@
+# Intel Mac install notes:
+# - PyTorch 2.6 is unavailable on macOS x86_64; use setup.sh instead of plain pip install.
+# - transformers 4.46.3 is required for PyTorch 2.2.x compatibility.
+
+torch==2.2.2
+torchaudio==2.2.2
+llvmlite==0.42.0
+numba==0.59.1
+chatterbox-tts==0.1.7
+transformers==4.46.3
+soundfile>=0.12.1
+huggingface_hub>=0.23.0,<1.0
